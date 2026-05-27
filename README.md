@@ -4,7 +4,7 @@
 
 ### Backend Developer · Java · Spring Boot · Spring Security · Microservices
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-sufiyan)
 [![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
@@ -13,10 +13,11 @@
 
 ### 👨‍💻 About Me
 
+- 🔭 Currently building a **microservices-based e-commerce backend** with Spring Boot
 - 🌱 Learning **Spring Cloud, Docker, and Kubernetes**
 - 💬 Ask me about **Java, Spring Boot, Spring Security, REST APIs, Microservices**
 - 📍 Based in **Hyderabad, India**
-- 🎯 Focused on building scalable, well-architected backend systems
+- 🎯 Focused on building scalable, secure, and well-architected backend systems
 
 ---
 
@@ -32,13 +33,14 @@
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 
 **Backend Development**
 
 ![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Monolithic](https://img.shields.io/badge/Monolithic_Architecture-005571?style=flat-square&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Eureka](https://img.shields.io/badge/Netflix_Eureka-E50914?style=flat-square&logo=netflix&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 **Databases**
 
@@ -78,7 +80,9 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [🛒 E-Commerce Microservices](https://github.com/iMohammedSufiyan/e-commerce) | Microservices backend with Product, Inventory & Order services, OpenAPI docs | Spring Boot · MongoDB · MySQL · Swagger |
+| [🏥 Healthcare Appointment System](https://github.com/iMohammedSufiyan/healthcare-app-repo) | 8-service microservices backend with JWT auth, Eureka, API Gateway & SMS notifications | Spring Boot · Spring Security · JWT · Eureka · MySQL |
+| [👥 Employee Management](https://github.com/iMohammedSufiyan/employee-management) | REST API for employee records with Spring Security and JPA | Spring Boot · Spring Security · MySQL · Hibernate |
+| [🛒 E-Commerce Microservices](https://github.com/iMohammedSufiyan/e-commerce) | Microservices backend with Product, Inventory & Order services | Spring Boot · MongoDB · MySQL · Swagger |
 | [📝 Keeper App](https://github.com/iMohammedSufiyan/keeper-app) | Google Keep-inspired note-taking app *(frontend exploration)* | React · Bootstrap · MUI |
 
 ---
@@ -100,7 +104,7 @@
 ### 📈 Currently Working On
 
 - [ ] Complete Order Service with inter-service communication (WebClient)
-- [ ] Add API Gateway with Spring Cloud Gateway
+- [ ] Add API Gateway (Spring Cloud Gateway) to e-commerce
 - [ ] Containerize services with Docker + Docker Compose
 - [ ] Deploy on AWS / Railway
 
