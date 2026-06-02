@@ -1,117 +1,91 @@
-<div align="center">
+<h1 align="center">Mohammed Sufiyan</h1>
+<h3 align="center">Java Backend Developer · 4+ Years · Hyderabad, India</h3>
 
-# Mohammed Sufiyan
-
-### Backend Developer · Java · Spring Boot · Spring Security · Microservices
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-sufiyan)
-[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-</div>
+<br/>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building a **microservices-based e-commerce backend** with Spring Boot
-- 🌱 Learning **Spring Cloud, Docker, and Kubernetes**
-- 💬 Ask me about **Java, Spring Boot, Spring Security, REST APIs, Microservices**
-- 📍 Based in **Hyderabad, India**
-- 🎯 Focused on building scalable, secure, and well-architected backend systems
+- 🔭 Senior Software Engineer with **4+ years** building production-grade backend systems
+- 🏦 Domain experience in **Healthcare** (CVS Health) and **Banking** (DBS Bank)
+- ⚙️ Specialised in **Spring Boot Microservices**, **RESTful APIs**, and **event-driven architecture**
+- 🌱 Currently learning **Apache Kafka** — building real-time event-driven microservices
+- 🚀 Working on: **Order Processing System** using Spring Boot + Kafka + Docker
+- 💬 Ask me about: `Java` `Spring Boot` `Microservices` `Spring Security` `JPA/Hibernate`
+- 📫 Reach me at: **mohammedsufiyaan92@gmail.com**
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**Languages & Frameworks**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-
-**Backend Development**
-
-![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-005571?style=flat-square&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Eureka](https://img.shields.io/badge/Netflix_Eureka-E50914?style=flat-square&logo=netflix&logoColor=white)
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
 **Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
-**Testing & API Tools**
+**Currently Adding to Stack**
 
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-25A162?style=flat-square&logo=java&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Build & Version Control**
+**Tools & Practices**
 
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
-
-**Methodologies**
-
-![Agile](https://img.shields.io/badge/Agile-Scrum-0052CC?style=flat-square&logo=jira&logoColor=white)
-
-**Frontend (Familiar With)**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
+### 🚧 Currently Building
 
-| Project | Description | Tech |
-|---|---|---|
-| [🏥 Healthcare Appointment System](https://github.com/iMohammedSufiyan/healthcare-app-repo) | 8-service microservices backend with JWT auth, Eureka, API Gateway & SMS notifications | Spring Boot · Spring Security · JWT · Eureka · MySQL |
-| [👥 Employee Management](https://github.com/iMohammedSufiyan/employee-management) | REST API for employee records with Spring Security and JPA | Spring Boot · Spring Security · MySQL · Hibernate |
-| [🛒 E-Commerce Microservices](https://github.com/iMohammedSufiyan/e-commerce) | Microservices backend with Product, Inventory & Order services | Spring Boot · MongoDB · MySQL · Swagger |
-| [📝 Keeper App](https://github.com/iMohammedSufiyan/keeper-app) | Google Keep-inspired note-taking app *(frontend exploration)* | React · Bootstrap · MUI |
+> **Real-Time Order Processing System** — Microservices + Apache Kafka + Docker
+>
+> An event-driven e-commerce backend where services communicate asynchronously via Kafka.
+> Stack: Spring Boot · Apache Kafka · Docker Compose · MySQL · Spring Data JPA
+>
+> ⭐ *Repo dropping soon — follow to get notified*
 
 ---
 
 ### 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=iMohammedSufiyan&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iMohammedSufiyan&layout=compact&theme=github_dark&hide_border=true" height="150"/>
+</p>
 
-![Mohammed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=iMohammedSufiyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iMohammedSufiyan&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=iMohammedSufiyan&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-### 📈 Currently Working On
-
-- [ ] Complete Order Service with inter-service communication (WebClient)
-- [ ] Add API Gateway (Spring Cloud Gateway) to e-commerce
-- [ ] Containerize services with Docker + Docker Compose
-- [ ] Deploy on AWS / Railway
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iMohammedSufiyan&theme=github-dark-blue&hide_border=true" height="150"/>
+</p>
 
 ---
 
-<div align="center">
+### 🤝 Connect with Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=iMohammedSufiyan&color=blue&style=flat-square)
+<p align="left">
+  <a href="https://linkedin.com/in/mohammed-sufiyan" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:mohammedsufiyaan92@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/iMohammedSufiyan" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-</div>
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=iMohammedSufiyan&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
+</p>
